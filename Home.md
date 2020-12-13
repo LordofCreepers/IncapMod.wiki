@@ -106,6 +106,8 @@ _13_
 Switch that determines if local player should have default IncapMod's HUD on. Only visible to client
 _1_
 
+(Yeah, I'm good at formatting documentations)
+
 3. Framework Interfaces
 	Even though addon is flexible whith ConVars, you can reach it's true power by using interfaces – combination of methods and hooks that you can use to retrieve or plug-in info to IncapMod. Function libraries are initialized at the top of the code file, and dimensions where they can be called (serverside, clientside, or both) is determined by file it's initialized in (sv_, cl_ and sh_  respectively). Hooks are listed at the bottom of the code file, and dimensions where they can be placed (serverside, clientside, or both) is determined by file it's listed in (sv_, cl_ and sh_ respectively). Go through source files to gather more info about it.
 
