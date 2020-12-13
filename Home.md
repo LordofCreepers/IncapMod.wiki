@@ -13,98 +13,98 @@ If you're reading this, you're about to choose IncapMod by TH3 D34DL3$$ to be yo
 	You can easily change settings of the addon using ConVars (console variables).  
 Here's list of all ConVars and brief description of what they're doing:
 	
-ConVar name
+**ConVar name**
 Description
-Default value
+_Default value_
 
-incapmod_healthonincap
+**incapmod_healthonincap**
 Amount of health to be given to player when he's incapacitated
-500
+_500_
 
-incapmod_defaultmaxrescuedist
+**incapmod_defaultmaxrescuedist**
 Player needs to be closer to victim than this value to start rescuing them
-100
+_100_
 
-incapmod_rescuedmgresetthreshold
+**incapmod_rescuedmgresetthreshold**
 Amount of damage player that is being rescued can take before rescue timer is reset
-0
+_0_
 
-incapmod_basebleedoutspeed
+**incapmod_basebleedoutspeed**
 Amount of health incapacitated players looses every interval
-5
+_5_
 
-incapmod_bleedinginterval
+**incapmod_bleedinginterval**
 Amount of time it takes to damage incapacitated player, in seconds
-1
+_1_
 
-incapmod_bleedingaccel
+**incapmod_bleedingaccel**
 Bleeding increases by 1 per each *valueofthisconvar* damage taken while being incapacitated. Damage from bleeding itself doesn't cause this. Negative values or zero disables this
-25
+_25_
 
-incapmod_rescuetime
+**incapmod_rescuetime**
 Amount of time it takes to rescue incapacitated player, in seconds
-5
+_5_
 
-incapmod_rescueteammatesonly
+**incapmod_rescueteammatesonly**
 Switch that determines if players can be rescued only by teammates
-1
+_1_
 
-incapmod_playerstandupsonspawn
+**incapmod_playerstandupsonspawn**
 Amount of “Stand-Ups” player has when he spawns
-0
+_0_
 
-incapmod_maxspeedwhileincapped
+**incapmod_maxspeedwhileincapped**
 Limit of speed while player is incapacitated
-0
+_0_
 
-incapmod_canmovewhilerescued
+**incapmod_canmovewhilerescued**
 Switch that determines whether player can move while another player is rescuing them
-0
+_0_
 
-incapmod_healthportiontorestore
+**incapmod_healthportiontorestore**
 The portion of max health that player restores when he's un-incapacitates
-0.3
+_0.3_
 
-incapmod_showdefaulthud
+**incapmod_showdefaulthud**
 Switch that determines if every player should have default IncapMod's HUD on
-1
+_1_
 
-incapmod_showdeathmarksthroughwalls
+**incapmod_showdeathmarksthroughwalls**
 Switch that determines if death skull above incapacitated players should be visible through walls. If incapmod_rescueteammatesonly
 is set to 1, death skull will only be visible through walls for teammates
-0
+_0_
 
-incapmod_teamsindexeslist
+**incapmod_teamsindexeslist**
 This is multiple indexes of teams separated by spaces that are included in list that is revoked or granted with ability of being incapacitated
-""
+_""_
 
-incapmod_teamssubtractivelist
+**incapmod_teamssubtractivelist**
 Switch that determines if teams from teamsindexeslist should be used to tell only teams which members should be incapacitated (1) or to tell that only teams which members should NOT be incapacitated (0)
-1
+_1_
 
-incapmod_weaponsnameslist
+**incapmod_weaponsnameslist**
 This is multiple names of weapons' classes separated by spaces that are allowed or disallowed to be used while being incapacitated
-"weapon_pistol weapon_357"
+_"weapon_pistol weapon_357"_
 
-incapmod_weaponssubtractivelist
+**incapmod_weaponssubtractivelist**
 Switch that determines if weapons from weaponsnameslist should be used to tell only weapons that can be used while being incapacitated (1) or to tell that only weapons that can NOT be used while being incapacitated
-0
+_0_
 
-incapmod_defaulttimescanbeincapacitated
+**incapmod_defaulttimescanbeincapacitated**
 Times player can be incapacitated before they die. If set to negative value, assumed to be infinite
--1
+_-1_
 
-incapmod_bleedingaccelerationmemory
+**incapmod_bleedingaccelerationmemory**
 Switch that determines whether bleeding acceleration should NOT be reset when player is rescued
-1
+_1_
 
-incapmod_consolemessagesettings
+**incapmod_consolemessagesettings**
 Set of bitflags that determine what debugging console messages will be printed to console. Only visible to server
-13
+_13_
 
-incapmod_cl_showdefaulthud
+**incapmod_cl_showdefaulthud**
 Switch that determines if local player should have default IncapMod's HUD on. Only visible to client
-1
+_1_
 
 3. Framework Interfaces
 	Even though addon is flexible whith ConVars, you can reach it's true power by using interfaces – combination of methods and hooks that you can use to retrieve or plug-in info to IncapMod. Function libraries are initialized at the top of the code file, and dimensions where they can be called (serverside, clientside, or both) is determined by file it's initialized in (sv_, cl_ and sh_  respectively). Hooks are listed at the bottom of the code file, and dimensions where they can be placed (serverside, clientside, or both) is determined by file it's listed in (sv_, cl_ and sh_ respectively). Go through source files to gather more info about it.
